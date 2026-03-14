@@ -2,6 +2,8 @@
 
 A reference architecture for building a unified multi-modal data lakehouse on AWS that processes documents, images, audio, and video through a single analytical interface.
 
+> ⚠️ **Disclaimer**: This is **reference architecture code** intended to accompany the [InfoQ article](https://www.infoq.com/articles/multimodal-lakehouse-bedrock-iceberg). The code demonstrates architectural patterns and AWS service integration but is **not production-ready**. You will need to customize resource names, ARNs, IAM policies, and test thoroughly in your environment before any production use.
+
 ## Architecture
 
 ```
